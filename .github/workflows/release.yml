@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   release:
-    runs-on: php-fpm-exporter
+    runs-on: ubuntu-latest
     permissions:
       contents: write # create the GitHub release and upload binaries
       packages: write # push images to ghcr.io/tn8or/php-fpm_exporter
