@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.1
 
 # GoReleaser (dockers_v2) puts each platform's binary under <os>/<arch>/.
 ARG TARGETPLATFORM
